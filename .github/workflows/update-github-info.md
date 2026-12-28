@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch:
@@ -28,13 +29,14 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and `site/content/github-info.md` before making any changes.
 
-Use the web-fetch tool to fetch both:
+Use the web-fetch tool to fetch all three sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
-Review items published in the seven days immediately before the run starts (UTC). Select only updates that are verified on those official pages, are not already covered in the content, and give developers practical guidance or useful GitHub news. Keep summaries short, preserve the existing page's structure and editorial angle, and link each addition directly to its official source. Do not invent details or turn the page into a link dump.
+For the GitHub Blog and Changelog, review items published in the seven days immediately before the run starts (UTC). From the Awesome Copilot workflows page, select only currently listed workflows that offer a new, practical example relevant to the page; do not imply an item is recent unless its publication date is stated. In every source, include only verified information not already covered in the content. Keep summaries short, preserve the existing page's structure and editorial angle, and link each addition directly to its source. Do not invent details or turn the page into a link dump.
 
 If a relevant item qualifies, update only `site/content/github-info.md`. Before proposing the change, ensure it is limited to this file. Create one non-draft pull request with a concise summary and source links so Mona can review it before publication; do not write directly to the default branch.
 
-Use `noop` with a brief reason if no new, useful, sufficiently sourced update qualifies or the content is already current. If a required file or either source cannot be accessed, do not guess; use `report_incomplete`.
+Use `noop` with a brief reason if no new, useful, sufficiently sourced update qualifies or the content is already current. If a required file or any source cannot be accessed, do not guess; use `report_incomplete`.
